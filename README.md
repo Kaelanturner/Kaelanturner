@@ -1,0 +1,6 @@
+- 👋 Hi, I’m @Kaelanturner
+- 👀 I’m interested in coding, fitness, and gaming!
+- 🌱 I’m currently learning python and German!
+- 💞️ I’m looking to learn coding!!
+- 😄 Pronouns: He / Him
+- ⚡ Fun fact: I have no coding experience, I want to be self-taught!
